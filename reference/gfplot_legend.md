@@ -25,7 +25,7 @@ gfplot_legend(labels, base_size = 11, hide_single = TRUE)
   Hide the legend when only one series is present, where it would only
   restate the axis. Set to `FALSE` when the legend carries information,
   as with the area under the curve printed by
-  [`plot_ROC()`](https://gflab.github.io/gfplot/reference/plot_ROC.md).
+  [`plot_ROC()`](https://fenggaolab.github.io/gfplot/reference/plot_ROC.md).
 
 ## Value
 

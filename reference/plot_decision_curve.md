@@ -55,7 +55,7 @@ plot_decision_curve(
 - palette:
 
   Palette name passed to
-  [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md).
+  [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md).
 
 - xlab, ylab, title:
 
@@ -71,7 +71,7 @@ A `ggplot` object.
 
 ## See also
 
-[`plot_calibration()`](https://gflab.github.io/gfplot/reference/plot_calibration.md)
+[`plot_calibration()`](https://fenggaolab.github.io/gfplot/reference/plot_calibration.md)
 for whether the predicted levels are honest.
 
 ## Examples

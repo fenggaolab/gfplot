@@ -50,7 +50,7 @@ plot_volcano(
 - palette:
 
   Palette name passed to
-  [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md).
+  [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md).
 
 - repel:
 

@@ -53,12 +53,12 @@ A `ggplot2` theme object.
 This theme is also the session baseline: attaching `gfplot` sets it as
 the global `ggplot2` theme so that figures drawn by other packages
 match. Set `options(gfplot.set_theme = FALSE)` before
-[`library(gfplot)`](https://github.com/gflab/gfplot) to keep an existing
-theme instead.
+[`library(gfplot)`](https://github.com/fenggaolab/gfplot) to keep an
+existing theme instead.
 
 ## See also
 
-[`gfplot_colors()`](https://gflab.github.io/gfplot/reference/gfplot_colors.md)
+[`gfplot_colors()`](https://fenggaolab.github.io/gfplot/reference/gfplot_colors.md)
 for the colours that go with it.
 
 ## Examples

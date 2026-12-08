@@ -16,7 +16,7 @@ get_color(palette, n = 6)
 
   Palette name: `"nature"`, `"jco"`, `"lancet"`, `"jama"`,
   `"jama_classic"`, `"house"` for the lab series ramp described in
-  [`gfplot_colors()`](https://gflab.github.io/gfplot/reference/gfplot_colors.md),
+  [`gfplot_colors()`](https://fenggaolab.github.io/gfplot/reference/gfplot_colors.md),
   or any other value, which selects the ColorBrewer `"Set1"` palette.
 
 - n:

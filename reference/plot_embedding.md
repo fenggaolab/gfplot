@@ -61,7 +61,7 @@ plot_embedding(
 - palette:
 
   Palette name passed to
-  [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md).
+  [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md).
 
 - title, xlab, ylab:
 
@@ -77,15 +77,16 @@ A `ggplot` object.
 
 ## Details
 
-[`plot_PCA()`](https://gflab.github.io/gfplot/reference/plot_PCA.md) and
-[`plot_UMAP()`](https://gflab.github.io/gfplot/reference/plot_UMAP.md)
+[`plot_PCA()`](https://fenggaolab.github.io/gfplot/reference/plot_PCA.md)
+and
+[`plot_UMAP()`](https://fenggaolab.github.io/gfplot/reference/plot_UMAP.md)
 are thin wrappers around this function, so a figure keeps the same look
 whichever embedding it shows.
 
 ## See also
 
-[`plot_PCA()`](https://gflab.github.io/gfplot/reference/plot_PCA.md),
-[`plot_UMAP()`](https://gflab.github.io/gfplot/reference/plot_UMAP.md)
+[`plot_PCA()`](https://fenggaolab.github.io/gfplot/reference/plot_PCA.md),
+[`plot_UMAP()`](https://fenggaolab.github.io/gfplot/reference/plot_UMAP.md)
 
 ## Examples
 

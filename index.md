@@ -35,7 +35,7 @@ the first by being opinionated about presentation:
   [`cowplot::theme_cowplot()`](https://wilkelab.org/cowplot/reference/theme_cowplot.html),
   so every figure in the session starts from the same look.
 - **Journal palettes.**
-  [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md)
+  [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md)
   returns colour-blind-friendly palettes in the `nature`, `jco`,
   `lancet`, `jama`, and `jama_classic` styles.
 
@@ -63,7 +63,7 @@ Installing from source through GitHub also works:
 ``` r
 
 # install.packages("remotes")
-remotes::install_github("gflab/gfplot")
+remotes::install_github("fenggaolab/gfplot")
 ```
 
 R 4.1 or later. The historical path `gaofeng21cn/gfplot` redirects here,
@@ -135,21 +135,21 @@ Every function returns a `ggplot` object.
 
 | Area | Functions |
 |----|----|
-| Survival | [`plot_KMCurve()`](https://gflab.github.io/gfplot/reference/plot_KMCurve.md), [`generate_time_event()`](https://gflab.github.io/gfplot/reference/generate_time_event.md) |
-| Discrimination | [`plot_ROC()`](https://gflab.github.io/gfplot/reference/plot_ROC.md), [`plot_TimeROC()`](https://gflab.github.io/gfplot/reference/plot_TimeROC.md), [`plot_MulROC()`](https://gflab.github.io/gfplot/reference/plot_MulROC.md) |
-| Prediction performance | [`plot_pr_curve()`](https://gflab.github.io/gfplot/reference/plot_pr_curve.md), [`plot_calibration()`](https://gflab.github.io/gfplot/reference/plot_calibration.md), [`plot_decision_curve()`](https://gflab.github.io/gfplot/reference/plot_decision_curve.md) |
-| Clinical utility | [`plot_decision_curve()`](https://gflab.github.io/gfplot/reference/plot_decision_curve.md) |
-| Time-to-event | [`plot_cumulative_incidence()`](https://gflab.github.io/gfplot/reference/plot_cumulative_incidence.md) |
-| Effect estimates | [`plot_forest()`](https://gflab.github.io/gfplot/reference/plot_forest.md), [`plot_lasso()`](https://gflab.github.io/gfplot/reference/plot_lasso.md) |
-| Sample-level figures | [`plot_RiskScore()`](https://gflab.github.io/gfplot/reference/plot_RiskScore.md), [`plot_Boxplot()`](https://gflab.github.io/gfplot/reference/plot_Boxplot.md), [`plot_barplot()`](https://gflab.github.io/gfplot/reference/plot_barplot.md), [`plot_cor()`](https://gflab.github.io/gfplot/reference/plot_cor.md), [`plot_violin()`](https://gflab.github.io/gfplot/reference/plot_violin.md) |
-| Projections | [`plot_embedding()`](https://gflab.github.io/gfplot/reference/plot_embedding.md), [`plot_PCA()`](https://gflab.github.io/gfplot/reference/plot_PCA.md), [`plot_UMAP()`](https://gflab.github.io/gfplot/reference/plot_UMAP.md), [`plot_tsne()`](https://gflab.github.io/gfplot/reference/plot_tsne.md) |
-| Matrix pattern | [`plot_heatmap()`](https://gflab.github.io/gfplot/reference/plot_heatmap.md), [`plot_confusion()`](https://gflab.github.io/gfplot/reference/plot_confusion.md) |
-| Genomic and omics | [`plot_volcano()`](https://gflab.github.io/gfplot/reference/plot_volcano.md), [`plot_GO()`](https://gflab.github.io/gfplot/reference/plot_GO.md) |
-| Trial response | [`plot_waterfall()`](https://gflab.github.io/gfplot/reference/plot_waterfall.md) |
-| Enrichment and immune | [`viewGSEA()`](https://gflab.github.io/gfplot/reference/viewGSEA.md), [`ggGSEA()`](https://gflab.github.io/gfplot/reference/ggGSEA.md), [`plot_immune()`](https://gflab.github.io/gfplot/reference/plot_immune.md) |
-| Style and output | [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md), [`gfplot_save()`](https://gflab.github.io/gfplot/reference/gfplot_save.md), [`gfplot_font_setup()`](https://gflab.github.io/gfplot/reference/gfplot_font_setup.md) |
+| Survival | [`plot_KMCurve()`](https://fenggaolab.github.io/gfplot/reference/plot_KMCurve.md), [`generate_time_event()`](https://fenggaolab.github.io/gfplot/reference/generate_time_event.md) |
+| Discrimination | [`plot_ROC()`](https://fenggaolab.github.io/gfplot/reference/plot_ROC.md), [`plot_TimeROC()`](https://fenggaolab.github.io/gfplot/reference/plot_TimeROC.md), [`plot_MulROC()`](https://fenggaolab.github.io/gfplot/reference/plot_MulROC.md) |
+| Prediction performance | [`plot_pr_curve()`](https://fenggaolab.github.io/gfplot/reference/plot_pr_curve.md), [`plot_calibration()`](https://fenggaolab.github.io/gfplot/reference/plot_calibration.md), [`plot_decision_curve()`](https://fenggaolab.github.io/gfplot/reference/plot_decision_curve.md) |
+| Clinical utility | [`plot_decision_curve()`](https://fenggaolab.github.io/gfplot/reference/plot_decision_curve.md) |
+| Time-to-event | [`plot_cumulative_incidence()`](https://fenggaolab.github.io/gfplot/reference/plot_cumulative_incidence.md) |
+| Effect estimates | [`plot_forest()`](https://fenggaolab.github.io/gfplot/reference/plot_forest.md), [`plot_lasso()`](https://fenggaolab.github.io/gfplot/reference/plot_lasso.md) |
+| Sample-level figures | [`plot_RiskScore()`](https://fenggaolab.github.io/gfplot/reference/plot_RiskScore.md), [`plot_Boxplot()`](https://fenggaolab.github.io/gfplot/reference/plot_Boxplot.md), [`plot_barplot()`](https://fenggaolab.github.io/gfplot/reference/plot_barplot.md), [`plot_cor()`](https://fenggaolab.github.io/gfplot/reference/plot_cor.md), [`plot_violin()`](https://fenggaolab.github.io/gfplot/reference/plot_violin.md) |
+| Projections | [`plot_embedding()`](https://fenggaolab.github.io/gfplot/reference/plot_embedding.md), [`plot_PCA()`](https://fenggaolab.github.io/gfplot/reference/plot_PCA.md), [`plot_UMAP()`](https://fenggaolab.github.io/gfplot/reference/plot_UMAP.md), [`plot_tsne()`](https://fenggaolab.github.io/gfplot/reference/plot_tsne.md) |
+| Matrix pattern | [`plot_heatmap()`](https://fenggaolab.github.io/gfplot/reference/plot_heatmap.md), [`plot_confusion()`](https://fenggaolab.github.io/gfplot/reference/plot_confusion.md) |
+| Genomic and omics | [`plot_volcano()`](https://fenggaolab.github.io/gfplot/reference/plot_volcano.md), [`plot_GO()`](https://fenggaolab.github.io/gfplot/reference/plot_GO.md) |
+| Trial response | [`plot_waterfall()`](https://fenggaolab.github.io/gfplot/reference/plot_waterfall.md) |
+| Enrichment and immune | [`viewGSEA()`](https://fenggaolab.github.io/gfplot/reference/viewGSEA.md), [`ggGSEA()`](https://fenggaolab.github.io/gfplot/reference/ggGSEA.md), [`plot_immune()`](https://fenggaolab.github.io/gfplot/reference/plot_immune.md) |
+| Style and output | [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md), [`gfplot_save()`](https://fenggaolab.github.io/gfplot/reference/gfplot_save.md), [`gfplot_font_setup()`](https://fenggaolab.github.io/gfplot/reference/gfplot_font_setup.md) |
 
-[`gfplot_families()`](https://gflab.github.io/gfplot/reference/gfplot_families.md)
+[`gfplot_families()`](https://fenggaolab.github.io/gfplot/reference/gfplot_families.md)
 lists every figure the package can draw, with its category and an
 example call.
 
@@ -157,17 +157,17 @@ Notable arguments:
 
 | Function | Argument | Purpose |
 |----|----|----|
-| [`plot_KMCurve()`](https://gflab.github.io/gfplot/reference/plot_KMCurve.md) | `risk.table` | Draw the number-at-risk table |
-| [`plot_KMCurve()`](https://gflab.github.io/gfplot/reference/plot_KMCurve.md) | `limit` | Censor follow-up at a time point |
-| [`plot_KMCurve()`](https://gflab.github.io/gfplot/reference/plot_KMCurve.md) | `annot` | Add your own annotation lines |
-| [`plot_ROC()`](https://gflab.github.io/gfplot/reference/plot_ROC.md) | `force05` | Flip markers that rank backwards |
-| [`plot_ROC()`](https://gflab.github.io/gfplot/reference/plot_ROC.md) | `percent.style` | Label axes as percentages |
-| [`plot_UMAP()`](https://gflab.github.io/gfplot/reference/plot_UMAP.md), [`plot_PCA()`](https://gflab.github.io/gfplot/reference/plot_PCA.md) | `palette` | Choose the group colours |
+| [`plot_KMCurve()`](https://fenggaolab.github.io/gfplot/reference/plot_KMCurve.md) | `risk.table` | Draw the number-at-risk table |
+| [`plot_KMCurve()`](https://fenggaolab.github.io/gfplot/reference/plot_KMCurve.md) | `limit` | Censor follow-up at a time point |
+| [`plot_KMCurve()`](https://fenggaolab.github.io/gfplot/reference/plot_KMCurve.md) | `annot` | Add your own annotation lines |
+| [`plot_ROC()`](https://fenggaolab.github.io/gfplot/reference/plot_ROC.md) | `force05` | Flip markers that rank backwards |
+| [`plot_ROC()`](https://fenggaolab.github.io/gfplot/reference/plot_ROC.md) | `percent.style` | Label axes as percentages |
+| [`plot_UMAP()`](https://fenggaolab.github.io/gfplot/reference/plot_UMAP.md), [`plot_PCA()`](https://fenggaolab.github.io/gfplot/reference/plot_PCA.md) | `palette` | Choose the group colours |
 | every plot | `font` | Override the typeface for one figure |
 
 ## Forest plots
 
-[`plot_forest()`](https://gflab.github.io/gfplot/reference/plot_forest.md)
+[`plot_forest()`](https://fenggaolab.github.io/gfplot/reference/plot_forest.md)
 draws hazard ratios, odds ratios, or mean differences with their
 confidence intervals and the numbers alongside. It reads a `clinstats`
 regression table directly, so a result goes from model to figure without
@@ -214,12 +214,12 @@ spec <- gfplot_spec(
 gfplot_save(gfplot_render(spec), "figure2.png", width = 7, height = 4)
 ```
 
-[`gfplot_families()`](https://gflab.github.io/gfplot/reference/gfplot_families.md)
+[`gfplot_families()`](https://fenggaolab.github.io/gfplot/reference/gfplot_families.md)
 lists every figure the package can draw and how to call it.
 
 ## Prediction performance and clinical utility
 
-[`plot_ROC()`](https://gflab.github.io/gfplot/reference/plot_ROC.md)
+[`plot_ROC()`](https://fenggaolab.github.io/gfplot/reference/plot_ROC.md)
 answers whether a model can rank patients. Three companion figures
 answer what follows, which is usually the harder question:
 
@@ -235,10 +235,10 @@ plot_calibration(probability, outcome, bins = 10)
 plot_decision_curve(probability, outcome)
 ```
 
-[`plot_calibration()`](https://gflab.github.io/gfplot/reference/plot_calibration.md)
+[`plot_calibration()`](https://fenggaolab.github.io/gfplot/reference/plot_calibration.md)
 bins the predictions into quantiles and draws binomial intervals, so
 each point rests on a similar number of observations.
-[`plot_decision_curve()`](https://gflab.github.io/gfplot/reference/plot_decision_curve.md)
+[`plot_decision_curve()`](https://fenggaolab.github.io/gfplot/reference/plot_decision_curve.md)
 draws the net benefit against treating everyone and treating no one.
 
 ## Competing risks
@@ -247,7 +247,7 @@ When a patient can experience one of several mutually exclusive events,
 a Kaplan-Meier estimate of a single event is biased upward: patients who
 had a competing event are still counted as being at risk of the event of
 interest.
-[`plot_cumulative_incidence()`](https://gflab.github.io/gfplot/reference/plot_cumulative_incidence.md)
+[`plot_cumulative_incidence()`](https://fenggaolab.github.io/gfplot/reference/plot_cumulative_incidence.md)
 uses the cumulative incidence function instead.
 
 ``` r
@@ -270,7 +270,7 @@ plot_embedding(data, groups, method = "tsne")  # PCA, t-SNE, or UMAP
 
 ## Save a figure
 
-[`gfplot_save()`](https://gflab.github.io/gfplot/reference/gfplot_save.md)
+[`gfplot_save()`](https://fenggaolab.github.io/gfplot/reference/gfplot_save.md)
 writes a file through a graphics device that can render the figure font,
 chosen from the file extension. `.png`, `.tiff`, `.jpg`, and `.pdf` are
 supported.
@@ -316,7 +316,7 @@ code and versions that drew it.
 
 Figures are drawn when they are printed, so a plot object is only turned
 into a file by
-[`gfplot_save()`](https://gflab.github.io/gfplot/reference/gfplot_save.md),
+[`gfplot_save()`](https://fenggaolab.github.io/gfplot/reference/gfplot_save.md),
 [`print()`](https://rdrr.io/r/base/print.html), or `ggsave()`.
 
 ## Fonts
@@ -327,7 +327,7 @@ the `quartz` device on macOS resolve system fonts directly.
 
 The base [`pdf()`](https://rdrr.io/r/grDevices/pdf.html) device keeps
 its own font table and is the one route that needs help.
-[`gfplot_font_setup()`](https://gflab.github.io/gfplot/reference/gfplot_font_setup.md)
+[`gfplot_font_setup()`](https://fenggaolab.github.io/gfplot/reference/gfplot_font_setup.md)
 reports the state of every route and registers Arial with
 [`pdf()`](https://rdrr.io/r/grDevices/pdf.html) through
 [extrafont](https://github.com/wch/extrafont) when it is installed:
@@ -352,9 +352,9 @@ a manuscript matches without per-figure tuning.
 
 | Function | What it sets |
 |----|----|
-| [`gfplot_theme()`](https://gflab.github.io/gfplot/reference/gfplot_theme.md) | Type, grid, panel border, and legend placement |
-| [`gfplot_colors()`](https://gflab.github.io/gfplot/reference/gfplot_colors.md) | Colours by role — `"model_curve"`, `"comparator_curve"`, `"reference_line"` |
-| [`gfplot_legend()`](https://gflab.github.io/gfplot/reference/gfplot_legend.md) | Legend wrapping and when to hide it |
+| [`gfplot_theme()`](https://fenggaolab.github.io/gfplot/reference/gfplot_theme.md) | Type, grid, panel border, and legend placement |
+| [`gfplot_colors()`](https://fenggaolab.github.io/gfplot/reference/gfplot_colors.md) | Colours by role — `"model_curve"`, `"comparator_curve"`, `"reference_line"` |
+| [`gfplot_legend()`](https://fenggaolab.github.io/gfplot/reference/gfplot_legend.md) | Legend wrapping and when to hide it |
 
 Colours are addressed by role rather than by hex value, so a figure
 states what a colour is for:
@@ -403,21 +403,21 @@ library(gfplot)
 
 Functions that build on specialised packages check for them at call time
 and report what to install, so
-[`library(gfplot)`](https://github.com/gflab/gfplot) always works.
+[`library(gfplot)`](https://github.com/fenggaolab/gfplot) always works.
 
 | Function | Back end | Install |
 |----|----|----|
-| [`plot_KMCurve()`](https://gflab.github.io/gfplot/reference/plot_KMCurve.md) | survminer | `install.packages("survminer")` |
-| [`plot_TimeROC()`](https://gflab.github.io/gfplot/reference/plot_TimeROC.md) | survivalROC | `install.packages("survivalROC")` |
-| [`plot_UMAP()`](https://gflab.github.io/gfplot/reference/plot_UMAP.md), `plot_embedding(method = "umap")` | umap | `install.packages("umap")` |
-| [`plot_tsne()`](https://gflab.github.io/gfplot/reference/plot_tsne.md) | Rtsne | `install.packages("Rtsne")` |
-| [`plot_lasso()`](https://gflab.github.io/gfplot/reference/plot_lasso.md) | glmnet | `install.packages("glmnet")` |
-| [`plot_immune()`](https://gflab.github.io/gfplot/reference/plot_immune.md) | ggradar | `remotes::install_github("ricardo-bion/ggradar")` |
-| [`viewGSEA()`](https://gflab.github.io/gfplot/reference/viewGSEA.md), [`ggGSEA()`](https://gflab.github.io/gfplot/reference/ggGSEA.md) | DOSE, fgsea | `BiocManager::install(c("DOSE", "fgsea"))` |
-| [`plot_barplot()`](https://gflab.github.io/gfplot/reference/plot_barplot.md), [`plot_violin()`](https://gflab.github.io/gfplot/reference/plot_violin.md) significance | ggpubr, ggsignif | `install.packages(c("ggpubr", "ggsignif"))` |
-| [`gfplot_save()`](https://gflab.github.io/gfplot/reference/gfplot_save.md) raster output | ragg | `install.packages("ragg")` |
+| [`plot_KMCurve()`](https://fenggaolab.github.io/gfplot/reference/plot_KMCurve.md) | survminer | `install.packages("survminer")` |
+| [`plot_TimeROC()`](https://fenggaolab.github.io/gfplot/reference/plot_TimeROC.md) | survivalROC | `install.packages("survivalROC")` |
+| [`plot_UMAP()`](https://fenggaolab.github.io/gfplot/reference/plot_UMAP.md), `plot_embedding(method = "umap")` | umap | `install.packages("umap")` |
+| [`plot_tsne()`](https://fenggaolab.github.io/gfplot/reference/plot_tsne.md) | Rtsne | `install.packages("Rtsne")` |
+| [`plot_lasso()`](https://fenggaolab.github.io/gfplot/reference/plot_lasso.md) | glmnet | `install.packages("glmnet")` |
+| [`plot_immune()`](https://fenggaolab.github.io/gfplot/reference/plot_immune.md) | ggradar | `remotes::install_github("ricardo-bion/ggradar")` |
+| [`viewGSEA()`](https://fenggaolab.github.io/gfplot/reference/viewGSEA.md), [`ggGSEA()`](https://fenggaolab.github.io/gfplot/reference/ggGSEA.md) | DOSE, fgsea | `BiocManager::install(c("DOSE", "fgsea"))` |
+| [`plot_barplot()`](https://fenggaolab.github.io/gfplot/reference/plot_barplot.md), [`plot_violin()`](https://fenggaolab.github.io/gfplot/reference/plot_violin.md) significance | ggpubr, ggsignif | `install.packages(c("ggpubr", "ggsignif"))` |
+| [`gfplot_save()`](https://fenggaolab.github.io/gfplot/reference/gfplot_save.md) raster output | ragg | `install.packages("ragg")` |
 | `gfplot_save(provenance = TRUE)` hashing | digest | `install.packages("digest")` |
-| [`plot_forest()`](https://gflab.github.io/gfplot/reference/plot_forest.md) from a clinstats table | clinstats | `remotes::install_github("gflab/clinstats")` |
+| [`plot_forest()`](https://fenggaolab.github.io/gfplot/reference/plot_forest.md) from a clinstats table | clinstats | `remotes::install_github("fenggaolab/clinstats")` |
 
 ## Citation
 
@@ -440,9 +440,9 @@ so those install commands became dead links.
 The package was restored in September 2026 from a verified `git bundle`
 of the full history. The recovered commit `89a60bdb` carries the
 original `0.1.0` sources unchanged and is tagged `v0.1.0`; `v0.2.0` and
-`v0.3.0` add the modernisation on top. The repository moved to the
-`gflab` organisation, which is why the personal path redirects here and
-both install commands resolve to the same commit.
+`v0.3.0` add the modernisation on top. The repository now lives under
+the `fenggaolab` organisation (`fenggaolab/gfplot`), and the historical
+personal path `gaofeng21cn/gfplot` continues to redirect here.
 
 Every exported function keeps its `0.1.0` name and arguments, so
 existing calls continue to work without edits. If you are reading this
@@ -452,15 +452,15 @@ again and no change to your code is required.
 ## Getting help
 
 Bug reports and feature requests are welcome through [GitHub
-Issues](https://github.com/gflab/gfplot/issues). Reference documentation
-for every function is on the [package
-site](https://gflab.github.io/gfplot/).
+Issues](https://github.com/fenggaolab/gfplot/issues). Reference
+documentation for every function is on the [package
+site](https://fenggaolab.github.io/gfplot/).
 
 ## License
 
 Apache License 2.0. See
-[LICENSE.md](https://gflab.github.io/gfplot/LICENSE.md). Copyright 2026
-FengGao Lab contributors.
+[LICENSE.md](https://fenggaolab.github.io/gfplot/LICENSE.md). Copyright
+2026 FengGao Lab contributors.
 
 Versions before `0.4.1` were released under the MIT licence; those tags
 keep the terms they were published with.

@@ -65,7 +65,7 @@ plot_violin(
 - palette:
 
   Palette name passed to
-  [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md).
+  [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md).
 
 - ylab, xlab, title:
 
@@ -81,7 +81,7 @@ A `ggplot` object.
 
 ## See also
 
-[`plot_Boxplot()`](https://gflab.github.io/gfplot/reference/plot_Boxplot.md)
+[`plot_Boxplot()`](https://fenggaolab.github.io/gfplot/reference/plot_Boxplot.md)
 for the box-only version.
 
 ## Examples

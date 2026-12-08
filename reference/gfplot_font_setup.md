@@ -29,7 +29,7 @@ A named logical vector, invisibly, with one entry per device route:
 `raster` (ragg PNG/TIFF/JPEG), `quartz` (macOS PDF and screen), and
 `pdf` (base [`pdf()`](https://rdrr.io/r/grDevices/pdf.html)). These are
 the routes
-[`gfplot_save()`](https://gflab.github.io/gfplot/reference/gfplot_save.md)
+[`gfplot_save()`](https://fenggaolab.github.io/gfplot/reference/gfplot_save.md)
 chooses between.
 
 ## Details
@@ -41,9 +41,9 @@ can use it.
 
 ## See also
 
-[`gfplot_save()`](https://gflab.github.io/gfplot/reference/gfplot_save.md)
+[`gfplot_save()`](https://fenggaolab.github.io/gfplot/reference/gfplot_save.md)
 to write a figure using a device that can render the font, and
-[`plot_KMCurve()`](https://gflab.github.io/gfplot/reference/plot_KMCurve.md)
+[`plot_KMCurve()`](https://fenggaolab.github.io/gfplot/reference/plot_KMCurve.md)
 for the `font` argument.
 
 ## Examples

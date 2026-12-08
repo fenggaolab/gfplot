@@ -99,12 +99,12 @@ plot_forest(
 
 A `ggplot` object, or a composed panel when `show_table = TRUE`, as with
 the risk table of
-[`plot_KMCurve()`](https://gflab.github.io/gfplot/reference/plot_KMCurve.md).
+[`plot_KMCurve()`](https://fenggaolab.github.io/gfplot/reference/plot_KMCurve.md).
 Both print and save the same way.
 
 ## See also
 
-[`gfplot_spec()`](https://gflab.github.io/gfplot/reference/gfplot_spec.md)
+[`gfplot_spec()`](https://fenggaolab.github.io/gfplot/reference/gfplot_spec.md)
 to build the same figure as a value. The companion package `clinstats`
 produces the estimates this draws.
 

@@ -53,7 +53,7 @@ plot_cumulative_incidence(
 - palette:
 
   Palette name passed to
-  [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md).
+  [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md).
 
 - xlab, ylab, title:
 
@@ -73,7 +73,7 @@ A `ggplot` object.
 
 ## See also
 
-[`plot_KMCurve()`](https://gflab.github.io/gfplot/reference/plot_KMCurve.md)
+[`plot_KMCurve()`](https://fenggaolab.github.io/gfplot/reference/plot_KMCurve.md)
 for a single event where no competing risk applies.
 
 ## Examples

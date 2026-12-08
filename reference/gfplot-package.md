@@ -18,28 +18,28 @@ including figures drawn by other packages — starts from the same look.
 
 This is a deliberate choice rather than an incidental side effect. Set
 `options(gfplot.set_theme = FALSE)` before
-[`library(gfplot)`](https://github.com/gflab/gfplot) to keep an existing
-theme;
+[`library(gfplot)`](https://github.com/fenggaolab/gfplot) to keep an
+existing theme;
 [`ggplot2::theme_set()`](https://ggplot2.tidyverse.org/reference/get_theme.html)
 can also be called afterwards to choose a different baseline.
 
 Font and colour follow the same principle. Arial is the default on every
 plotting function, and
-[`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md)
+[`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md)
 returns journal palettes, so figures are consistent across a manuscript
 without per-figure tuning. See
-[`gfplot_save()`](https://gflab.github.io/gfplot/reference/gfplot_save.md)
+[`gfplot_save()`](https://fenggaolab.github.io/gfplot/reference/gfplot_save.md)
 for writing files that render the font correctly.
 
 ## See also
 
 Useful links:
 
-- <https://github.com/gflab/gfplot>
+- <https://github.com/fenggaolab/gfplot>
 
-- <https://gflab.github.io/gfplot/>
+- <https://fenggaolab.github.io/gfplot/>
 
-- Report bugs at <https://github.com/gflab/gfplot/issues>
+- Report bugs at <https://github.com/fenggaolab/gfplot/issues>
 
 ## Author
 

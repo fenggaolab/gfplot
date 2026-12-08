@@ -54,7 +54,7 @@ plot_calibration(
 - palette:
 
   Palette name passed to
-  [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md).
+  [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md).
 
 - ci_level:
 
@@ -74,9 +74,9 @@ A `ggplot` object.
 
 ## See also
 
-[`plot_ROC()`](https://gflab.github.io/gfplot/reference/plot_ROC.md) for
-discrimination,
-[`plot_decision_curve()`](https://gflab.github.io/gfplot/reference/plot_decision_curve.md)
+[`plot_ROC()`](https://fenggaolab.github.io/gfplot/reference/plot_ROC.md)
+for discrimination,
+[`plot_decision_curve()`](https://fenggaolab.github.io/gfplot/reference/plot_decision_curve.md)
 for whether acting on the predictions helps.
 
 ## Examples

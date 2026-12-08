@@ -13,16 +13,16 @@ gfplot_render(spec)
 - spec:
 
   A specification from
-  [`gfplot_spec()`](https://gflab.github.io/gfplot/reference/gfplot_spec.md).
+  [`gfplot_spec()`](https://fenggaolab.github.io/gfplot/reference/gfplot_spec.md).
 
 ## Value
 
 A `ggplot` object, ready to print or pass to
-[`gfplot_save()`](https://gflab.github.io/gfplot/reference/gfplot_save.md).
+[`gfplot_save()`](https://fenggaolab.github.io/gfplot/reference/gfplot_save.md).
 
 ## See also
 
-[`gfplot_spec()`](https://gflab.github.io/gfplot/reference/gfplot_spec.md)
+[`gfplot_spec()`](https://fenggaolab.github.io/gfplot/reference/gfplot_spec.md)
 
 ## Examples
 

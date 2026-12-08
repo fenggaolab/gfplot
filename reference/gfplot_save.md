@@ -81,7 +81,7 @@ the `"provenance"` attribute when one is written.
 
 ## See also
 
-[`gfplot_font_setup()`](https://gflab.github.io/gfplot/reference/gfplot_font_setup.md)
+[`gfplot_font_setup()`](https://fenggaolab.github.io/gfplot/reference/gfplot_font_setup.md)
 to see which devices can render a font.
 
 ## Examples

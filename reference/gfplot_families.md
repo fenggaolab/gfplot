@@ -3,9 +3,9 @@
 Returns an index of the available figure families with the category they
 belong to and how to call them. Families with `type = "spec"` are driven
 by
-[`gfplot_spec()`](https://gflab.github.io/gfplot/reference/gfplot_spec.md)
+[`gfplot_spec()`](https://fenggaolab.github.io/gfplot/reference/gfplot_spec.md)
 and
-[`gfplot_render()`](https://gflab.github.io/gfplot/reference/gfplot_render.md);
+[`gfplot_render()`](https://fenggaolab.github.io/gfplot/reference/gfplot_render.md);
 families with `type = "function"` are called directly.
 
 ## Usage
@@ -28,7 +28,7 @@ draws it, and an example call.
 
 ## See also
 
-[`gfplot_spec()`](https://gflab.github.io/gfplot/reference/gfplot_spec.md)
+[`gfplot_spec()`](https://fenggaolab.github.io/gfplot/reference/gfplot_spec.md)
 to build a figure programmatically.
 
 ## Examples

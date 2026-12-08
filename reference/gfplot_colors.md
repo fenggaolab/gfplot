@@ -26,9 +26,9 @@ A named character vector of colours.
 
 ## See also
 
-[`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md)
+[`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md)
 for journal palettes and
-[`gfplot_theme()`](https://gflab.github.io/gfplot/reference/gfplot_theme.md)
+[`gfplot_theme()`](https://fenggaolab.github.io/gfplot/reference/gfplot_theme.md)
 for the type and grid settings that go with these colours.
 
 ## Examples

@@ -38,7 +38,7 @@ plot_pr_curve(
 - palette:
 
   Palette name passed to
-  [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md).
+  [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md).
 
 - title:
 
@@ -59,9 +59,9 @@ A `ggplot` object.
 
 ## See also
 
-[`plot_ROC()`](https://gflab.github.io/gfplot/reference/plot_ROC.md) for
-discrimination,
-[`plot_calibration()`](https://gflab.github.io/gfplot/reference/plot_calibration.md)
+[`plot_ROC()`](https://fenggaolab.github.io/gfplot/reference/plot_ROC.md)
+for discrimination,
+[`plot_calibration()`](https://fenggaolab.github.io/gfplot/reference/plot_calibration.md)
 for the level of the predictions.
 
 ## Examples

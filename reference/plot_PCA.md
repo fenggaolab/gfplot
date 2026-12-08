@@ -32,7 +32,7 @@ plot_PCA(
 - palette:
 
   Palette name passed to
-  [`get_color()`](https://gflab.github.io/gfplot/reference/get_color.md).
+  [`get_color()`](https://fenggaolab.github.io/gfplot/reference/get_color.md).
 
 - font:
 
@@ -41,7 +41,7 @@ plot_PCA(
 - ...:
 
   Passed to
-  [`plot_embedding()`](https://gflab.github.io/gfplot/reference/plot_embedding.md),
+  [`plot_embedding()`](https://fenggaolab.github.io/gfplot/reference/plot_embedding.md),
   for example `ellipse`, `seed`, or `label_centres`.
 
 ## Value
