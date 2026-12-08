@@ -36,9 +36,9 @@ are consistent across a manuscript without per-figure tuning. See
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://github.com/gflab/gfplot}
-  \item \url{https://gflab.github.io/gfplot/}
-  \item Report bugs at \url{https://github.com/gflab/gfplot/issues}
+  \item \url{https://github.com/fenggaolab/gfplot}
+  \item \url{https://fenggaolab.github.io/gfplot/}
+  \item Report bugs at \url{https://github.com/fenggaolab/gfplot/issues}
 }
 
 }

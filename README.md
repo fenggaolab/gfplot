@@ -1,11 +1,11 @@
 # gfplot
 
 <!-- badges: start -->
-[![R-CMD-check](https://github.com/gflab/gfplot/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/gflab/gfplot/actions/workflows/R-CMD-check.yaml)
-[![pkgdown](https://github.com/gflab/gfplot/actions/workflows/pkgdown.yaml/badge.svg)](https://gflab.github.io/gfplot/)
+[![R-CMD-check](https://github.com/fenggaolab/gfplot/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/fenggaolab/gfplot/actions/workflows/R-CMD-check.yaml)
+[![pkgdown](https://github.com/fenggaolab/gfplot/actions/workflows/pkgdown.yaml/badge.svg)](https://fenggaolab.github.io/gfplot/)
 [![r-universe version](https://gflab.r-universe.dev/gfplot/badges/version)](https://gflab.r-universe.dev/gfplot)
 [![r-universe status](https://gflab.r-universe.dev/gfplot/badges/checks)](https://gflab.r-universe.dev/gfplot)
-[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/gflab/gfplot/blob/master/LICENSE.md)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/fenggaolab/gfplot/blob/master/LICENSE.md)
 <!-- badges: end -->
 
 Publication-ready figures for cancer bioinformatics, in the style the lab
@@ -61,7 +61,7 @@ Installing from source through GitHub also works:
 
 ```r
 # install.packages("remotes")
-remotes::install_github("gflab/gfplot")
+remotes::install_github("fenggaolab/gfplot")
 ```
 
 R 4.1 or later. The historical path `gaofeng21cn/gfplot` redirects here, so
@@ -382,7 +382,7 @@ report what to install, so `library(gfplot)` always works.
 | `plot_barplot()`, `plot_violin()` significance | ggpubr, ggsignif | `install.packages(c("ggpubr", "ggsignif"))` |
 | `gfplot_save()` raster output | ragg | `install.packages("ragg")` |
 | `gfplot_save(provenance = TRUE)` hashing | digest | `install.packages("digest")` |
-| `plot_forest()` from a clinstats table | clinstats | `remotes::install_github("gflab/clinstats")` |
+| `plot_forest()` from a clinstats table | clinstats | `remotes::install_github("fenggaolab/clinstats")` |
 
 ## Citation
 
@@ -404,9 +404,8 @@ those install commands became dead links.
 The package was restored in September 2026 from a verified `git bundle` of the
 full history. The recovered commit `89a60bdb` carries the original `0.1.0`
 sources unchanged and is tagged `v0.1.0`; `v0.2.0` and `v0.3.0` add the
-modernisation on top. The repository moved to the `gflab` organisation, which
-is why the personal path redirects here and both install commands resolve to
-the same commit.
+modernisation on top. The repository now lives under the `fenggaolab` organisation (`fenggaolab/gfplot`),
+and the historical personal path `gaofeng21cn/gfplot` continues to redirect here.
 
 Every exported function keeps its `0.1.0` name and arguments, so existing
 calls continue to work without edits. If you are reading this because an
@@ -416,9 +415,9 @@ to your code is required.
 ## Getting help
 
 Bug reports and feature requests are welcome through
-[GitHub Issues](https://github.com/gflab/gfplot/issues). Reference
+[GitHub Issues](https://github.com/fenggaolab/gfplot/issues). Reference
 documentation for every function is on the
-[package site](https://gflab.github.io/gfplot/).
+[package site](https://fenggaolab.github.io/gfplot/).
 
 ## License
 
