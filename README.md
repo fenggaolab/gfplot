@@ -3,8 +3,8 @@
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/fenggaolab/gfplot/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/fenggaolab/gfplot/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/fenggaolab/gfplot/actions/workflows/pkgdown.yaml/badge.svg)](https://fenggaolab.github.io/gfplot/)
-[![r-universe version](https://gflab.r-universe.dev/gfplot/badges/version)](https://gflab.r-universe.dev/gfplot)
-[![r-universe status](https://gflab.r-universe.dev/gfplot/badges/checks)](https://gflab.r-universe.dev/gfplot)
+[![r-universe version](https://fenggaolab.r-universe.dev/gfplot/badges/version)](https://fenggaolab.r-universe.dev/gfplot)
+[![r-universe status](https://fenggaolab.r-universe.dev/gfplot/badges/checks)](https://fenggaolab.r-universe.dev/gfplot)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/fenggaolab/gfplot/blob/master/LICENSE.md)
 <!-- badges: end -->
 
@@ -48,12 +48,12 @@ consistently. See [Figure style](#figure-style) to change any part of it.
 ## Installation
 
 Prebuilt binaries for Linux, macOS, and Windows come from
-[r-universe](https://gflab.r-universe.dev/gfplot), so no compiler is needed:
+[r-universe](https://fenggaolab.r-universe.dev/gfplot), so no compiler is needed:
 
 ```r
 install.packages(
   "gfplot",
-  repos = c(gflab = "https://gflab.r-universe.dev", CRAN = "https://cloud.r-project.org")
+  repos = c(fenggaolab = "https://fenggaolab.r-universe.dev", CRAN = "https://cloud.r-project.org")
 )
 ```
 
