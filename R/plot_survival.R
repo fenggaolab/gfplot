@@ -47,6 +47,29 @@ plot_KMCurve <- function(clinical, labels, limit = NULL, annot = NULL,
     event[time > limit] <- FALSE
     time[time > limit] <- limit
   }
+  complete <- !(is.na(time) | is.na(event))
+  if (!is.null(color) && !is.null(names(color))) {
+    labels <- factor(labels, levels = names(color))
+  } else if (is.factor(labels)) {
+    labels <- labels
+  } else if (is.logical(labels)) {
+    labels <- factor(labels, levels = c(FALSE, TRUE))
+  } else {
+    group_order <- as.character(stats::na.omit(unique(labels[complete])))
+    labels <- factor(labels, levels = group_order)
+  }
+
+  present_levels <- as.character(stats::na.omit(levels(droplevels(labels[complete]))))
+  if (is.null(color)) {
+    color <- if (identical(tolower(palette), "house")) {
+      unname(gfplot_group_colors(present_levels))
+    } else {
+      get_color(palette, n = length(present_levels))
+    }
+  } else if (!is.null(names(color))) {
+    color <- unname(color[present_levels])
+  }
+
   df <- data.frame(futime = time, fustat = event, group = labels)
   surv <- survival::survfit(survival::Surv(futime, fustat) ~ group, data = df)
   survstats <- survival::survdiff(
@@ -58,28 +81,12 @@ plot_KMCurve <- function(clinical, labels, limit = NULL, annot = NULL,
     length(survstats$n) - 1
   )
 
-  complete <- !(is.na(time) | is.na(event))
-  if (!is.null(color)) {
-    if (!is.null(names(color))) {
-      labels <- factor(labels, levels = names(color))
-    }
+  # Derive legend labels directly from survfit strata so curve identity can
+  # never drift out of order relative to survival curves or risk table rows.
+  legend.labs <- if (!is.null(surv$strata)) {
+    sub("^[^=]*=", "", names(surv$strata))
   } else {
-    group_levels <- unique(as.character(labels[complete]))
-    color <- if (identical(tolower(palette), "house")) {
-      unname(gfplot_group_colors(group_levels))
-    } else {
-      get_color(palette, n = length(group_levels))
-    }
-  }
-
-  if (is.factor(labels)) {
-    legend.labs <- as.character(stats::na.omit(levels(droplevels(labels[complete]))))
-  } else if (is.logical(labels)) {
-    labels <- factor(labels, levels = c(FALSE, TRUE))
-    legend.labs <- as.character(stats::na.omit(levels(droplevels(labels))))
-  } else {
-    legend.labs <- as.character(stats::na.omit(unique(labels[complete])))
-    labels <- factor(labels, levels = legend.labs)
+    present_levels
   }
 
   p <- survminer::ggsurvplot(

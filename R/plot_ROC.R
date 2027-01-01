@@ -195,7 +195,10 @@ plot_TimeROC <- function(scores, survival, time_points, groups,
 #'
 #' Each element of `scores` is matched with the corresponding element of
 #' `labels`, which allows the curves to come from different cohorts or
-#' endpoints rather than from different markers of the same cohort.
+#' endpoints rather than from different markers of the same cohort. Rows with
+#' missing values in either `scores[[i]]` or `labels[[i]]` are dropped, and
+#' curves use `direction = "<"` (higher score indicates the positive class) to
+#' match [plot_ROC()].
 #'
 #' @param scores A named list of numeric marker vectors.
 #' @param labels A list of binary outcomes, one per element of `scores`.
@@ -216,19 +219,24 @@ plot_TimeROC <- function(scores, survival, time_points, groups,
 plot_MulROC <- function(scores, labels, palette = "house", color = NULL,
                         legend.pos = "bottom", title = NULL,
                         font = "Arial", percent.style = FALSE) {
-  df.plot <- do.call(rbind, lapply(seq_along(scores), function(i) {
-    index <- !is.na(scores[[i]])
-    roc2 <- pROC::roc(labels[[i]][index], scores[[i]][index], quiet = TRUE)
+  rocs <- lapply(seq_along(scores), function(i) {
+    index <- !is.na(scores[[i]]) & !is.na(labels[[i]])
+    pROC::roc(
+      labels[[i]][index],
+      scores[[i]][index],
+      direction = "<",
+      quiet = TRUE
+    )
+  })
+  df.plot <- do.call(rbind, lapply(seq_along(rocs), function(i) {
     data.frame(
-      FP = 1 - roc2$specificities,
-      TP = roc2$sensitivities,
+      FP = 1 - rocs[[i]]$specificities,
+      TP = rocs[[i]]$sensitivities,
       group = names(scores)[i]
     )
   }))
 
-  aucs <- t(vapply(seq_along(scores), function(i) {
-    index <- !is.na(scores[[i]])
-    roc2 <- pROC::roc(labels[[i]][index], scores[[i]][index], quiet = TRUE)
+  aucs <- t(vapply(rocs, function(roc2) {
     pROC::ci(roc2)[c(2, 1, 3)]
   }, numeric(3)))
   width <- max(nchar(names(scores))) + 1

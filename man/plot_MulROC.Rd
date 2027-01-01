@@ -39,7 +39,10 @@ A \code{ggplot} object.
 \description{
 Each element of \code{scores} is matched with the corresponding element of
 \code{labels}, which allows the curves to come from different cohorts or
-endpoints rather than from different markers of the same cohort.
+endpoints rather than from different markers of the same cohort. Rows with
+missing values in either \code{scores[[i]]} or \code{labels[[i]]} are dropped, and
+curves use \code{direction = "<"} (higher score indicates the positive class) to
+match \code{\link[=plot_ROC]{plot_ROC()}}.
 }
 \examples{
 set.seed(1)

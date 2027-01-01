@@ -52,8 +52,8 @@ plot_pr_curve <- function(scores, labels, positive = NULL,
     if (!isTRUE(show_auc)) {
       return(name)
     }
-    # Trapezoid rule over recall, ordered by increasing recall.
-    part <- part[order(part$recall), , drop = FALSE]
+    # Trapezoid rule over recall, ordered by increasing recall (anchor (0, 1) first).
+    part <- part[order(part$recall, -part$precision), , drop = FALSE]
     area <- sum(
       diff(part$recall) *
         (utils::head(part$precision, -1) + utils::tail(part$precision, -1)) / 2
@@ -89,17 +89,22 @@ plot_pr_curve <- function(scores, labels, positive = NULL,
   p
 }
 
-# Precision and recall across every score threshold.
+# Precision and recall across unique score thresholds with (0, 1) anchor.
 gfplot_precision_recall <- function(score, outcome, group) {
   order_index <- order(score, decreasing = TRUE)
   score <- score[order_index]
   outcome <- outcome[order_index]
   positives <- cumsum(outcome == 1)
   predicted <- seq_along(outcome)
+  # Evaluate tied scores together at their last position so precision/recall
+  # and PR-AUC are invariant to sample row order.
+  last_in_group <- !duplicated(score, fromLast = TRUE)
+  positives <- positives[last_in_group]
+  predicted <- predicted[last_in_group]
   total_positive <- sum(outcome == 1)
   data.frame(
-    recall = positives / total_positive,
-    precision = positives / predicted,
+    recall = c(0, positives / total_positive),
+    precision = c(1, positives / predicted),
     group = group,
     stringsAsFactors = FALSE
   )
@@ -146,6 +151,10 @@ plot_calibration <- function(probability, outcome, positive = NULL,
   check_length(markers[[1]], y, "probability", "outcome")
   if (bins < 2) {
     cli::cli_abort("{.arg bins} must be at least 2.")
+  }
+  if (!is.numeric(ci_level) || length(ci_level) != 1L ||
+      !is.finite(ci_level) || ci_level <= 0 || ci_level >= 1) {
+    cli::cli_abort("{.arg ci_level} must be a single finite number strictly between 0 and 1.")
   }
 
   curves <- do.call(rbind, lapply(names(markers), function(name) {
@@ -197,9 +206,16 @@ plot_calibration <- function(probability, outcome, positive = NULL,
 # Bin the predictions and summarise the observed proportion in each bin.
 gfplot_calibration_bins <- function(probability, outcome, group, bins,
                                     ci_level) {
+  if (!is.numeric(ci_level) || length(ci_level) != 1L ||
+      !is.finite(ci_level) || ci_level <= 0 || ci_level >= 1) {
+    cli::cli_abort("{.arg ci_level} must be a single finite number strictly between 0 and 1.")
+  }
   keep <- !is.na(probability) & !is.na(outcome)
   probability <- probability[keep]
   outcome <- outcome[keep]
+  if (!all(outcome %in% c(0, 1))) {
+    cli::cli_abort("{.arg outcome} must contain only binary 0/1 values.")
+  }
   if (length(probability) < bins) {
     cli::cli_abort(c(
       "Not enough observations for {bins} bins.",
