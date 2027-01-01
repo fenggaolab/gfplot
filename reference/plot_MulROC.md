@@ -2,7 +2,11 @@
 
 Each element of `scores` is matched with the corresponding element of
 `labels`, which allows the curves to come from different cohorts or
-endpoints rather than from different markers of the same cohort.
+endpoints rather than from different markers of the same cohort. Rows
+with missing values in either `scores[[i]]` or `labels[[i]]` are
+dropped, and curves use `direction = "<"` (higher score indicates the
+positive class) to match
+[`plot_ROC()`](https://fenggaolab.github.io/gfplot/reference/plot_ROC.md).
 
 ## Usage
 
