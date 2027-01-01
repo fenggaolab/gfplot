@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/fenggaolab/gfplot/blob/master/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/fenggaolab/gfplot/blob/main/DESCRIPTION)
 
 Gao F (2027). *gfplot: Publication-Ready Figures for Cancer
 Bioinformatics*. R package version 0.6.0,
