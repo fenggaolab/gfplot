@@ -1,0 +1,19 @@
+name: Cleanup PR Caches
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions: {}
+
+concurrency:
+  group: cleanup-pr-caches-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    permissions:
+      actions: write
+    uses: fenggaolab/.github/.github/workflows/reusable-cleanup-pr-caches.yml@acbaaa1b68a5126cd2ea76c8cd549267a50f5b2b
+    with:
+      pr_number: "${{ github.event.pull_request.number }}"
