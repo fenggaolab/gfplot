@@ -23,11 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        config:
-          - {os: macos-latest, r: 'release'}
-          - {os: windows-latest, r: 'release'}
-          - {os: ubuntu-latest, r: 'release'}
-          - {os: ubuntu-latest, r: 'oldrel-1'}
+        config: ${{ fromJSON(github.event_name == 'pull_request' && '[{"os":"ubuntu-latest","r":"release"}]' || '[{"os":"macos-latest","r":"release"},{"os":"windows-latest","r":"release"},{"os":"ubuntu-latest","r":"release"},{"os":"ubuntu-latest","r":"oldrel-1"}]') }}
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
       R_KEEP_PKG_SOURCE: yes
@@ -65,10 +61,10 @@ jobs:
       - uses: r-lib/actions/check-r-package@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2
         with:
           upload-snapshots: true
-          build_args: 'c("--no-manual")'
+          build_args: ${{ github.event_name == 'pull_request' && 'c("--no-manual", "--no-build-vignettes")' || 'c("--no-manual")' }}
           # Not --as-cran: that forces every Suggests entry to be installable,
           # which contradicts the optional-back-end design above. The
           # explicit _R_CHECK_FORCE_SUGGESTS_=false env setting is what makes
           # an absent optional back end a note rather than a failure, and
           # error-on keeps real warnings fatal.
-          args: 'c("--no-manual")'
+          args: ${{ github.event_name == 'pull_request' && 'c("--no-manual", "--ignore-vignettes")' || 'c("--no-manual")' }}
